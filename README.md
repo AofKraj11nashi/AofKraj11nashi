@@ -13,18 +13,18 @@ Building practical software, learning the fundamentals, and improving one projec
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
 I'm **Aof**, a **Computer Science student at Leeds Trinity University** with an interest in software engineering, full-stack development, mobile apps, and building products that solve everyday problems.
 
-- 📱 **Building:** **DoodleMove**, a movement and focus app for people who spend time at a desk, using **React Native, Expo, TypeScript, and Supabase**. *(Private repository; in development.)*
-- 🌐 **Exploring:** A **DoodleMove website** using **Next.js** and Supabase. *(Private repository; in development.)*
-- 🎓 **University work:** **Lokemon**, an MIT App Inventor team project, and practical programming coursework.
-- 🧩 **Approach:** Learn the fundamentals, test my assumptions, and make each iteration a little better.
+-  **Building:** **DoodleMove**, a movement and focus app for people who spend time at a desk, using **React Native, Expo, TypeScript, and Supabase**. *(Private repository; in development.)*
+-  **Exploring:** A **DoodleMove website** using **Next.js** and Supabase. *(Private repository; in development.)*
+-  **University work:** **Lokemon**, an MIT App Inventor team project, and practical programming coursework.
+-  **Approach:** Learn the fundamentals, test my assumptions, and make each iteration a little better.
 
 > I enjoy the process of turning an idea into something people can actually use.
 
-## 🛠️ Languages & Tools
+##  Languages & Tools
 
 **Building with**
 
@@ -52,7 +52,7 @@ I'm **Aof**, a **Computer Science student at Leeds Trinity University** with an 
   <img alt="Antigravity" src="https://img.shields.io/badge/Antigravity-4355B9?style=for-the-badge" />
 </p>
 
-## 📚 Currently Learning
+## Currently Learning
 
 | Area | What I'm practising |
 | --- | --- |
@@ -64,7 +64,7 @@ I'm **Aof**, a **Computer Science student at Leeds Trinity University** with an 
 
 Some of my public university and practice work is available in [Software-Development-Activities](https://github.com/AofKraj11nashi/Software-Development-Activities).
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <div align="center">
 
