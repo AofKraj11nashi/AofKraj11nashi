@@ -11,7 +11,7 @@
 
 # Hey, I'm Aof! 👋
 
-[![Animated intro](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&repeat=true&width=660&height=60&lines=AofKraj11nashi;Aspiring+Software+Engineer;Full-Stack+%26+Mobile+Developer;Building+DoodleMove)](https://github.com/AofKraj11nashi)
+[![Animated intro](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&repeat=true&width=660&height=60&lines=AofKraj11nashi;Aspiring+Software+Engineer;Full-Stack+%26+Mobile+Developer;Building+Software+Artefacts)](https://github.com/AofKraj11nashi)
 
 ### Computer Science Student • Aspiring Software Engineer • Full-Stack & Mobile Development
 
