@@ -36,14 +36,6 @@ I'm **Aof**, a **Computer Science student at Leeds Trinity University** with an 
 > I enjoy the process of turning an idea into something people can actually use.
 
 
-<div align="center">
-
-[![DoodleMove animated ASCII character art](assets/doodlemove-ascii-fade.svg)](https://github.com/AofKraj11nashi)
-
-<sub>DoodleMove — ASCII characters fading into view. Animation may be limited by GitHub's SVG rendering.</sub>
-
-</div>
-
 ##  Languages & Tools
 
 **Building with**
