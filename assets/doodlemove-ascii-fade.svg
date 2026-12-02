@@ -1,46 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="520" viewBox="0 0 760 520" role="img" aria-label="DoodleMove ASCII logo fading into view">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" role="img" aria-label="DoodleMove character-based ASCII logo with cascading fade animation">
   <style>
-    .base { fill:#0d1725; }
-    .terminal { font: 11px monospace; fill:#a7ebc8; letter-spacing:0; }
-    .fade { animation:appear 7s ease-in-out infinite; transform-origin:center; }
-    .label { font: bold 34px monospace; fill:#d0f7df; text-anchor:middle; }
-    .caption { font: 15px monospace; fill:#89b3ac; text-anchor:middle; }
-    .decor { stroke:#327d74; stroke-width:2; fill:none; }
-    @keyframes appear { 0%,7% {opacity:0} 26%,75% {opacity:1} 97%,100% {opacity:0} }
-    @media (prefers-reduced-motion:reduce) { .fade { animation:none; opacity:1; } }
+    .bg{fill:#0d1725}
+    .frame{fill:none;stroke:#2a766d;stroke-width:2}
+    .ascii{fill:#b1f2d9;font:16px 'Courier New',monospace;opacity:0;animation:linefade 8s ease-in-out infinite}
+    .label{fill:#d4f7e2;font:700 32px 'Courier New',monospace;text-anchor:middle;animation:fade 8s ease-in-out infinite}
+    .sub{fill:#89b3ac;font:16px 'Courier New',monospace;text-anchor:middle;animation:fade 8s ease-in-out infinite}
+    @keyframes linefade{0%,4%{opacity:0}30%,75%{opacity:1}95%,100%{opacity:0}}
+    @keyframes fade{0%,20%{opacity:0}36%,75%{opacity:1}95%,100%{opacity:0}}
+    @media (prefers-reduced-motion:reduce){.ascii,.label,.sub{animation:none;opacity:1}}
   </style>
-  <rect class="base" x="2" y="2" width="756" height="516" rx="20"/>
-  <rect class="decor" x="18" y="18" width="724" height="484" rx="14"/>
-  <text x="42" y="52" font-family="monospace" font-size="16" fill="#75c6a8">&gt; doodlemove --logo --ascii</text>
-  <circle cx="705" cy="43" r="6" fill="#75c6a8"/>
-  <g class="fade">
-    <g class="terminal">
-    <text x="112" y="102" xml:space="preserve">                            ##############</text>
-    <text x="112" y="115" xml:space="preserve">                        ####          ####</text>
-    <text x="112" y="128" xml:space="preserve">                      ####      ####</text>
-    <text x="112" y="141" xml:space="preserve">                    ##</text>
-    <text x="112" y="154" xml:space="preserve">                  ####          ####</text>
-    <text x="112" y="167" xml:space="preserve">                  ##          ##    ####</text>
-    <text x="112" y="180" xml:space="preserve">                  ##        ##        ##</text>
-    <text x="112" y="193" xml:space="preserve">                ##          ##        ##</text>
-    <text x="112" y="206" xml:space="preserve">                ##          ##        ##</text>
-    <text x="112" y="219" xml:space="preserve">                ####          ##    ##</text>
-    <text x="112" y="232" xml:space="preserve">                  ##            ####</text>
-    <text x="112" y="245" xml:space="preserve">                ##              ##</text>
-    <text x="112" y="258" xml:space="preserve">                ##                ##</text>
-    <text x="112" y="271" xml:space="preserve">              ##                  ####</text>
-    <text x="112" y="284" xml:space="preserve">              ##                    ##</text>
-    <text x="112" y="297" xml:space="preserve">              ##                    ####</text>
-    <text x="112" y="310" xml:space="preserve">              ##            ##        ##</text>
-    <text x="112" y="323" xml:space="preserve">              ##            ##        ##</text>
-    <text x="112" y="336" xml:space="preserve">              ##            ##          ##</text>
-    <text x="112" y="349" xml:space="preserve">              ##            ##            ########</text>
-    <text x="112" y="362" xml:space="preserve">              ##            ####                  ##</text>
-    <text x="112" y="375" xml:space="preserve">                ##            ######################</text>
-    <text x="112" y="388" xml:space="preserve">                ####</text>
-    </g>
-    <path d="M195 418 Q380 436 560 418" stroke="#48ba99" stroke-width="5" fill="none" stroke-linecap="round"/>
-    <text class="label" x="380" y="465">DoodleMove</text>
-    <text class="caption" x="380" y="487">MOVE • FOCUS • RESET</text>
-  </g>
+  <rect class="bg" width="760" height="540" rx="20"/>
+  <rect class="frame" x="18" y="18" width="724" height="504" rx="14"/>
+  <text x="40" y="53" fill="#75c6a8" font-family="monospace" font-size="17">&gt; doodlemove --ascii --fade</text>
+    <text x="380" y="91" text-anchor="middle" xml:space="preserve" class="ascii" style="animation-delay:0.000s">             ______________</text>
+    <text x="380" y="108" text-anchor="middle" xml:space="preserve" class="ascii" style="animation-delay:0.085s">          .-'              `-.</text>
+    <text x="380" y="125" text-anchor="middle" xml:space="preserve" class="ascii" style="animation-delay:0.170s">        .'       _____        `.</text>
+    <text x="380" y="142" text-anchor="middle" xml:space="preserve" class="ascii" style="animation-delay:0.255s">       /      .-'     `-.       \</text>
+    <text x="380" y="159" text-anchor="middle" xml:space="preserve" class="ascii" style="animation-delay:0.340s">      /      /   .---.   \       |</text>
+    <text x="380" y="176" text-anchor="middle" xml:space="preserve" class="ascii" style="animation-delay:0.425s">     |      |   (     )   |      |</text>
+    <text x="380" y="193" text-anchor="middle" xml:space="preserve" class="ascii" style="animation-delay:0.510s">     |      |    `---'    |      |</text>
+    <text x="380" y="210" text-anchor="middle" xml:space="preserve" class="ascii" style="animation-delay:0.595s">     |       \           /       |</text>
+    <text x="380" y="227" text-anchor="middle" xml:space="preserve" class="ascii" style="animation-delay:0.680s">     |        `-._____.-'       /</text>
+    <text x="380" y="244" text-anchor="middle" xml:space="preserve" class="ascii" style="animation-delay:0.765s">     |     .                  .'</text>
+    <text x="380" y="261" text-anchor="middle" xml:space="preserve" class="ascii" style="animation-delay:0.850s">     |    / `-.             /</text>
+    <text x="380" y="278" text-anchor="middle" xml:space="preserve" class="ascii" style="animation-delay:0.935s">     |   |     \          /</text>
+    <text x="380" y="295" text-anchor="middle" xml:space="preserve" class="ascii" style="animation-delay:1.020s">     |   |      |        |</text>
+    <text x="380" y="312" text-anchor="middle" xml:space="preserve" class="ascii" style="animation-delay:1.105s">     |   |      |        `-.__</text>
+    <text x="380" y="329" text-anchor="middle" xml:space="preserve" class="ascii" style="animation-delay:1.190s">     |   |       \             `--.</text>
+    <text x="380" y="346" text-anchor="middle" xml:space="preserve" class="ascii" style="animation-delay:1.275s">      \   \       `-.             |</text>
+    <text x="380" y="363" text-anchor="middle" xml:space="preserve" class="ascii" style="animation-delay:1.360s">       `-. `-.       `-------------'</text>
+    <text x="380" y="380" text-anchor="middle" xml:space="preserve" class="ascii" style="animation-delay:1.445s">          `--' </text>
+  <text class="label" x="380" y="460">DoodleMove</text>
+  <text class="sub" x="380" y="488">MOVE / FOCUS / RESET</text>
 </svg>
