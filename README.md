@@ -1,29 +1,11 @@
 <div align="center">
 
-<pre align="center">
- █████╗  ██████╗ ███████╗
-██╔══██╗██╔═══██╗██╔════╝
-███████║██║   ██║█████╗
-██╔══██║██║   ██║██╔══╝
-██║  ██║╚██████╔╝██║
-╚═╝  ╚═╝ ╚═════╝ ╚═╝
-</pre>
-
-# Hey, I'm Aof! 👋
-
-[![Animated intro](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&repeat=true&width=660&height=60&lines=AofKraj11nashi;Aspiring+Software+Engineer;Full-Stack+%26+Mobile+Developer;Building+Software+Artefacts)](https://github.com/AofKraj11nashi)
-
-### Computer Science Student • Aspiring Software Engineer • Full-Stack & Mobile Development
-
-Building practical software, learning the fundamentals, and improving one project at a time.
-
-📍 **Leeds, UK**
+<img src="./assets/ascii-pisa-terminal-profile.svg" alt="ASCII-style Leaning Tower of Pisa in red and black with AofKraj11nashi profile details" width="100%" />
 
 [![GitHub Profile](https://img.shields.io/badge/GitHub-AofKraj11nashi-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AofKraj11nashi)
-[![Learning in Public](https://img.shields.io/badge/Always-Learning-0A66C2?style=for-the-badge&logo=bookstack&logoColor=white)](#currently-learning)
+[![Always Learning](https://img.shields.io/badge/Always-Learning-BA1C2C?style=for-the-badge&logo=bookstack&logoColor=white)](#currently-learning)
 
 </div>
-
 ---
 
 ## About Me
@@ -101,7 +83,7 @@ Some of my public university and practice work is available in [Software-Develop
 
 <div align="center">
 
-**Thanks for visiting!** 🚀  
+**Thanks for visiting!**   
 *Learning, building, and improving — one commit at a time.*
 
 </div>
