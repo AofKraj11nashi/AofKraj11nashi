@@ -82,7 +82,7 @@ Computer Science student at Leeds Trinity University, interested in full-stack a
 
 - **GitHub:** [@AofKraj11nashi](https://github.com/AofKraj11nashi)
 - **Collaboration:** Reach out through an appropriate public repository's Issues or Discussions, where enabled.
-- **Email:"" 2407015@leedstrinity.ac.uk
+- **Email:** 2407015@leedstrinity.ac.uk
 
 <!-- Add a LinkedIn profile, portfolio website, or public contact email here once you decide what to share. -->
 
