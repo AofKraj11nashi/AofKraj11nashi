@@ -17,22 +17,22 @@ Computer Science student at Leeds Trinity University, interested in full-stack a
 
 ## Languages & Tools
 
-`stack $ ls ~/stack | wc -l` — 19 technologies
+<img src="./assets/terminal-stack-heading.svg" alt="Technology stack — 19 technologies" width="100%" />
 
 **`BUILDING WITH`**
 
 <table>
 <tr>
-<td align="center" width="130"><img src="https://skillicons.dev/icons?i=ts&amp;theme=dark" alt="TypeScript logo" width="48" height="48" /><br/><b><code>TypeScript</code></b></td>
-<td align="center" width="130"><img src="https://skillicons.dev/icons?i=js&amp;theme=dark" alt="JavaScript logo" width="48" height="48" /><br/><b><code>JavaScript</code></b></td>
-<td align="center" width="130"><img src="https://skillicons.dev/icons?i=html&amp;theme=dark" alt="HTML5 logo" width="48" height="48" /><br/><b><code>HTML5</code></b></td>
-<td align="center" width="130"><img src="https://skillicons.dev/icons?i=css&amp;theme=dark" alt="CSS3 logo" width="48" height="48" /><br/><b><code>CSS3</code></b></td>
-<td align="center" width="130"><img src="https://skillicons.dev/icons?i=react&amp;theme=dark" alt="React Native logo" width="48" height="48" /><br/><b><code>React Native</code></b></td>
-<td align="center" width="130"><img src="https://cdn.simpleicons.org/expo/FFFFFF" alt="Expo logo" width="44" height="44" /><br/><b><code>Expo</code></b></td>
+<td align="center" width="130"><img src="https://skillicons.dev/icons?i=ts&amp;theme=dark" alt="TypeScript logo" title="TypeScript" width="48" height="48" /><br/><b><code>TypeScript</code></b></td>
+<td align="center" width="130"><img src="https://skillicons.dev/icons?i=js&amp;theme=dark" alt="JavaScript logo" title="JavaScript" width="48" height="48" /><br/><b><code>JavaScript</code></b></td>
+<td align="center" width="130"><img src="https://skillicons.dev/icons?i=html&amp;theme=dark" alt="HTML5 logo" title="HTML5" width="48" height="48" /><br/><b><code>HTML5</code></b></td>
+<td align="center" width="130"><img src="https://skillicons.dev/icons?i=css&amp;theme=dark" alt="CSS3 logo" title="CSS3" width="48" height="48" /><br/><b><code>CSS3</code></b></td>
+<td align="center" width="130"><img src="https://skillicons.dev/icons?i=react&amp;theme=dark" alt="React Native logo" title="React Native" width="48" height="48" /><br/><b><code>React Native</code></b></td>
+<td align="center" width="130"><img src="https://cdn.simpleicons.org/expo/FFFFFF" alt="Expo logo" title="Expo" width="44" height="44" /><br/><b><code>Expo</code></b></td>
 </tr>
 <tr>
-<td align="center" width="130"><img src="https://skillicons.dev/icons?i=nextjs&amp;theme=dark" alt="Next.js logo" width="48" height="48" /><br/><b><code>Next.js</code></b></td>
-<td align="center" width="130"><img src="https://skillicons.dev/icons?i=supabase&amp;theme=dark" alt="Supabase logo" width="48" height="48" /><br/><b><code>Supabase</code></b></td>
+<td align="center" width="130"><img src="https://skillicons.dev/icons?i=nextjs&amp;theme=dark" alt="Next.js logo" title="Next.js" width="48" height="48" /><br/><b><code>Next.js</code></b></td>
+<td align="center" width="130"><img src="https://skillicons.dev/icons?i=supabase&amp;theme=dark" alt="Supabase logo" title="Supabase" width="48" height="48" /><br/><b><code>Supabase</code></b></td>
 </tr>
 </table>
 
@@ -40,19 +40,19 @@ Computer Science student at Leeds Trinity University, interested in full-stack a
 
 <table>
 <tr>
-<td align="center" width="130"><img src="https://skillicons.dev/icons?i=cs&amp;theme=dark" alt="C# logo" width="48" height="48" /><br/><b><code>C#</code></b></td>
-<td align="center" width="130"><img src="https://skillicons.dev/icons?i=py&amp;theme=dark" alt="Python logo" width="48" height="48" /><br/><b><code>Python</code></b></td>
-<td align="center" width="130"><img src="https://cdn.simpleicons.org/sqlite/70B9E8" alt="SQL logo" width="44" height="44" /><br/><b><code>SQL</code></b></td>
-<td align="center" width="130"><img src="https://skillicons.dev/icons?i=git&amp;theme=dark" alt="Git logo" width="48" height="48" /><br/><b><code>Git</code></b></td>
-<td align="center" width="130"><img src="https://skillicons.dev/icons?i=github&amp;theme=dark" alt="GitHub logo" width="48" height="48" /><br/><b><code>GitHub</code></b></td>
-<td align="center" width="130"><img src="https://skillicons.dev/icons?i=vscode&amp;theme=dark" alt="VS Code logo" width="48" height="48" /><br/><b><code>VS Code</code></b></td>
+<td align="center" width="130"><img src="https://skillicons.dev/icons?i=cs&amp;theme=dark" alt="C# logo" title="C#" width="48" height="48" /><br/><b><code>C#</code></b></td>
+<td align="center" width="130"><img src="https://skillicons.dev/icons?i=py&amp;theme=dark" alt="Python logo" title="Python" width="48" height="48" /><br/><b><code>Python</code></b></td>
+<td align="center" width="130"><img src="https://cdn.simpleicons.org/sqlite/70B9E8" alt="SQL logo" title="SQL" width="44" height="44" /><br/><b><code>SQL</code></b></td>
+<td align="center" width="130"><img src="https://skillicons.dev/icons?i=git&amp;theme=dark" alt="Git logo" title="Git" width="48" height="48" /><br/><b><code>Git</code></b></td>
+<td align="center" width="130"><img src="https://skillicons.dev/icons?i=github&amp;theme=dark" alt="GitHub logo" title="GitHub" width="48" height="48" /><br/><b><code>GitHub</code></b></td>
+<td align="center" width="130"><img src="https://skillicons.dev/icons?i=vscode&amp;theme=dark" alt="VS Code logo" title="VS Code" width="48" height="48" /><br/><b><code>VS Code</code></b></td>
 </tr>
 <tr>
-<td align="center" width="130"><img src="https://skillicons.dev/icons?i=visualstudio&amp;theme=dark" alt="Visual Studio logo" width="48" height="48" /><br/><b><code>Visual Studio</code></b></td>
-<td align="center" width="130"><img src="https://cdn.simpleicons.org/cursor/FFFFFF" alt="Cursor logo" width="44" height="44" /><br/><b><code>Cursor</code></b></td>
-<td align="center" width="130"><img src="https://cdn.simpleicons.org/cisco/049FD9" alt="Cisco Packet Tracer logo" width="44" height="44" /><br/><b><code>Cisco Packet Tracer</code></b></td>
-<td align="center" width="130"><img src="https://skillicons.dev/icons?i=pycharm&amp;theme=dark" alt="PyCharm logo" width="48" height="48" /><br/><b><code>PyCharm</code></b></td>
-<td align="center" width="130"><img src="https://img.shields.io/badge/AG-4355B9?style=flat-square" alt="Antigravity custom badge" width="48" /><br/><b><code>Antigravity</code></b></td>
+<td align="center" width="130"><img src="https://skillicons.dev/icons?i=visualstudio&amp;theme=dark" alt="Visual Studio logo" title="Visual Studio" width="48" height="48" /><br/><b><code>Visual Studio</code></b></td>
+<td align="center" width="130"><img src="https://cdn.simpleicons.org/cursor/FFFFFF" alt="Cursor logo" title="Cursor" width="44" height="44" /><br/><b><code>Cursor</code></b></td>
+<td align="center" width="130"><img src="https://cdn.simpleicons.org/cisco/049FD9" alt="Cisco Packet Tracer logo" title="Cisco Packet Tracer" width="44" height="44" /><br/><b><code>Cisco Packet Tracer</code></b></td>
+<td align="center" width="130"><img src="https://skillicons.dev/icons?i=pycharm&amp;theme=dark" alt="PyCharm logo" title="PyCharm" width="48" height="48" /><br/><b><code>PyCharm</code></b></td>
+<td align="center" width="130"><img src="https://img.shields.io/badge/AG-4355B9?style=flat-square" alt="Antigravity custom badge" title="Antigravity" width="48" /><br/><b><code>Antigravity</code></b></td>
 </tr>
 </table>
 
