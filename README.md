@@ -47,6 +47,7 @@ Some of my public university and practice work is available in [Software-Develop
 
 - **GitHub:** [@AofKraj11nashi](https://github.com/AofKraj11nashi)
 - **Collaboration:** Reach out through an appropriate public repository's Issues or Discussions, where enabled.
+- **Email:"" 2407015@leedstrinity.ac.uk
 
 <!-- Add a LinkedIn profile, portfolio website, or public contact email here once you decide what to share. -->
 
