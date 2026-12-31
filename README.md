@@ -17,6 +17,8 @@
 
 Building practical software, learning the fundamentals, and improving one project at a time.
 
+📍 **Leeds, UK**
+
 [![GitHub Profile](https://img.shields.io/badge/GitHub-AofKraj11nashi-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AofKraj11nashi)
 [![Learning in Public](https://img.shields.io/badge/Always-Learning-0A66C2?style=for-the-badge&logo=bookstack&logoColor=white)](#currently-learning)
 
