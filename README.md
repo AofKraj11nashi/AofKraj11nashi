@@ -78,6 +78,8 @@ Computer Science student at Leeds Trinity University, interested in full-stack a
 
 <sub>Stats are provided by a third-party service and may be temporarily unavailable. Language percentages reflect GitHub repositories, not overall proficiency; private repositories may be excluded.</sub>
 
+[![Profile Badge](https://img.shields.io/badge/-AofKraj11nashi-0A0A0A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AofKraj11nashi)
+
 ## Contact
 
 - **GitHub:** [@AofKraj11nashi](https://github.com/AofKraj11nashi)
